@@ -35,4 +35,8 @@ Support for categories (e.g., JS, HTML, CSS, Aptitude)
 Save user scores with local storage or database. 
 
 ## OUTPUT ##
+<img width="1919" height="961" alt="Image" src="https://github.com/user-attachments/assets/44970649-54e2-4869-9136-ded297784ec8" />
+<img width="1903" height="961" alt="Image" src="https://github.com/user-attachments/assets/0ebabd44-3643-41f3-8340-ce2af463c17e" />
+<img width="1900" height="918" alt="Image" src="https://github.com/user-attachments/assets/253d0613-0382-4858-ba8b-2af62f4b81d4" />
+<img width="1917" height="959" alt="Image" src="https://github.com/user-attachments/assets/f765d97d-1db3-44f2-aad2-eaf7305e4da6" />
 
